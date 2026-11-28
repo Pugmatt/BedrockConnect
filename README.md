@@ -125,8 +125,7 @@ There are multiple BedrockConnect instances available hosted by the community av
 | 5.161.83.73 | | <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" height="20"> | [Cybrancee](https://github.com/cybrancee) |  Located in Virginia, United States  |
 | 2.59.252.99 | | <img src="https://flagicons.lipis.dev/flags/4x3/kr.svg" height="20"> | [Minjae](https://github.com/minj-ae) | Located in Seoul, South Korea |
 | 57.128.153.204 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AdrianJoeK](https://github.com/AdrianJoeK) | UK instance. DNS method enabled. |
-| 82.22.36.200 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/ch.svg" height="20"> | [AlbieBH](https://github.com/AlbieBH) | Swiss - Shares player database with 87.106.68.173 |
-| 87.106.68.173 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AlbieBH](https://github.com/AlbieBH) | UK - Shares player database with 82.22.36.200 |
+| 216.213.181.209 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AlbieBH](https://github.com/AlbieBH) | UK - Can also be used as a regular ad-blocking DNS. There is no need to set a secondary DNS with this DNS server. |
 </details>
 
 
