@@ -30,7 +30,7 @@ There are two primary methods available to join BedrockConnect:
 - Video walkthrough: https://www.youtube.com/watch?v=zalT_oR1nPM
 
 **Xbox**:
-- Go into your console's internet settings, and set the primary DNS to 104.238.130.180 and secondary DNS to 8.8.8.8
+- Go into your console's internet settings, and set the primary DNS to 104.238.130.180 and secondary DNS to 1.1.1.1
 - Open Minecraft and go to the "Servers" tab. Join a redirect-compatible featured server to open BedrockConnect
    - **Redirect-compatible servers**: Mineville, Lifeboat, Enchanted, Galaxite, The Hive
 - Video walkthrough: https://www.youtube.com/watch?v=g8mHvasVHMs
@@ -49,7 +49,7 @@ There are two primary methods available to join BedrockConnect:
 
 3. In "Advance Settings", set the "DNS settings" to "Manual"
 
-4. Enter 45.55.68.52 for the primary DNS and 8.8.8.8 for the secondary DNS, and select "Ok"
+4. Enter 45.55.68.52 for the primary DNS and 1.1.1.1 for the secondary DNS, and select "Ok"
 
 5. Wait for connection to test
 
