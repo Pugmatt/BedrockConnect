@@ -121,7 +121,7 @@ There are multiple BedrockConnect instances available hosted by the community av
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 104.238.130.180 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" height="20"> | [Pugmatt](https://github.com/Pugmatt) | Main instance. Multiple load balanced servers. If issues occur on PS4/PS5 with DNS method, replace primary DNS address with 45.55.68.52 |
 | 134.255.231.119 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/de.svg" height="20"> | [ZAP-Hosting](https://github.com/zaphosting) |  |
-| 185.169.180.190 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/tr.svg" height="20"> | [hasankayra04](https://github.com/hasankayra04) | DNS service with NextDNS [Status Page](https://status.hasankayra04.com) (Listed as "Dns Resolver" & "BedrockConnect") |
+| 82.153.241.153 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/tr.svg" height="20"> | [hasankayra04](https://github.com/hasankayra04) | DNS service with NextDNS [Status Page](https://status.hasankayra04.com) (Listed as "Dns Resolver" & "BedrockConnect") |
 | 5.161.83.73 | | <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" height="20"> | [Cybrancee](https://github.com/cybrancee) |  Located in Virginia, United States  |
 | 2.59.252.99 | | <img src="https://flagicons.lipis.dev/flags/4x3/kr.svg" height="20"> | [Minjae](https://github.com/minj-ae) | Located in Seoul, South Korea |
 | 57.128.153.204 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AdrianJoeK](https://github.com/AdrianJoeK) | UK instance. DNS method enabled. |
