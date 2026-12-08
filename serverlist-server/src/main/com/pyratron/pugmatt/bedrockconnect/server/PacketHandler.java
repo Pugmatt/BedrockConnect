@@ -176,7 +176,7 @@ public class PacketHandler implements BedrockPacketHandler {
 
                                 switch (featuredServer) {
                                     case 0: // Hive
-                                        transfer(getIP("geo.hivebedrock.network"), 19132);
+                                        transfer(!BedrockConnect.getConfig().canFetchFeaturedIps() ? getIP("nethernet.playhive.com") : "ember.hivebedrock.cloud", 19132);
                                         break;
                                     case 1: // Cubecraft
                                         transfer(!BedrockConnect.getConfig().canFetchFeaturedIps() ? getIP("mco.cubecraft.net") : "mco.cubecraft.net", 19132);

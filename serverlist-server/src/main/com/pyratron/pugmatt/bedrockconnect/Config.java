@@ -191,7 +191,7 @@ public class Config {
                             br.write("<?xml version=\"1.0\" encoding=\"utf-8\"?>\n" +
                                     "<DNSMasqConfig xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n" +
                                     "  <DNSMasqEntries>\n" +
-                                    "    <DNSMasqHost name=\"hivebedrock.network\" a=\"" + selectedIP + "\" />\n" +
+                                    "    <DNSMasqHost name=\"nethernet.playhive.com\" a=\"" + selectedIP + "\" />\n" +
                                     "    <DNSMasqHost name=\"play.inpvp.net\" a=\"" + selectedIP + "\" />\n" +
                                     "    <DNSMasqHost name=\"mco.lbsg.net\" a=\"" + selectedIP + "\" />\n" +
                                     "    <DNSMasqHost name=\"play.lbsg.net\" a=\"" + selectedIP + "\" />\n" +
@@ -339,7 +339,7 @@ public class Config {
                 // for the featured servers if fetching the featured ips is set to disabled
                 File ipFile = new File("featured_server_ips.json");
                 if (ipFile.createNewFile()) {
-                    featuredServerIps.put("hivebedrock.network", "167.114.81.89");
+                    featuredServerIps.put("nethernet.playhive.com", "167.114.81.89");
                     featuredServerIps.put("mco.cubecraft.net", "51.178.75.10");
                     featuredServerIps.put("mco.lbsg.net", "142.44.240.96");
                     featuredServerIps.put("play.inpvp.net", "52.234.130.241");

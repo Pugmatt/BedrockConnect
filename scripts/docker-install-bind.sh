@@ -117,7 +117,7 @@ sed -i '/recursion/d' $NAMED_OPTIONS
 sed -i '/additional-from-cache/d' $NAMED_OPTIONS
 sed -i 's/^options {/options {\n\trecursion no;/' $NAMED_OPTIONS
 
-add_domain hivebedrock.network @ geo
+add_domain playhive.com @ nethernet
 add_domain inpvp.net play
 add_domain lbsg.net mco
 add_domain galaxite.net play
