@@ -20,8 +20,32 @@ Below are instructions for setting up BedrockConnect on your game console, it ty
 
 There are two primary methods available to join BedrockConnect:
 
-### DNS Method (recommended, no download required)
+### "Add Friend" Method
+<sub>(This method utilizes [MCXboxBroadcast](https://github.com/rtm516/MCXboxBroadcast) to supply this join option)</sub>
+
+- In the Minecraft main menu, click "Play" and then go to the "Social" tab, and click "Search for people" or "Find Cross-Platform Friends" (whichever is available on your game version)
+
+- Search for any of the following gamer tags:
+  	- ***BCMain*** / ***BCMain1*** / ***BCMain2*** / ***BCMain3***
+  	
+	... and add this user as friend
+
+- Return to the Minecraft main menu, and wait about 30 seconds. Then click "Play" and return to the "Social" tab
+
+- Wait a moment, and you should soon see the added gamertag under "Joinable friends" (If the join option doesn't appear, you may need to wait another minute for the bot to process the friend request, or try adding a different bot gamer tag from above)
+
+- Click the gamertag and then "Join game" to connect to BedrockConnect
+
+*In order to make room in the friendslist, main instance bots routinely removes players from it's list that are inactive for ~1-3 days (Threshold varies depending on current traffic the bot is getting) If this happens, simply add back the gamertag.*
+
+#### DNS Method (Issues as of 26.70)
 <details><summary>📟 (Click to expand)</summary>
+
+---
+
+⚠️ *This method is not working as intended as of 26.70 due to some changes in Minecraft's client code. Try using 'Add Friend' method if this does not work.*
+
+--- 
 
 **Nintendo Switch**:
 - Go into your console's internet settings, and set the primary DNS to 104.238.130.180 and secondary DNS to 8.8.8.8
@@ -85,18 +109,6 @@ There are two primary methods available to join BedrockConnect:
 
 </details>
 
-#### "Add Friend" Method (requires download)
-<details><summary>👥 (Click to expand)</summary>
-	
----
-
-ℹ️ *The public bots have been turned off until further notice due to inscalability with player growth and other security related concerns.*
-
---- 
-	
-Follow the ["Standalone" install instructions from MCXboxBroadcast repo](https://github.com/MCXboxBroadcast/Broadcaster?tab=readme-ov-file#standalone), and set the target server address in your config.yml to 104.238.130.180.
-</details>
-
 
 If you're having trouble connecting to the serverlist, try running through the [troubleshooting page](https://github.com/Pugmatt/BedrockConnect/wiki/Troubleshooting)
 
@@ -117,15 +129,15 @@ There are multiple BedrockConnect instances available hosted by the community av
 ### List of Instances
 <details><summary>📁 (Click to expand list)</summary>
 	
-| IP Address | DNS-Method Enabled | Location | Maintainer | Note |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| 104.238.130.180 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" height="20"> | [Pugmatt](https://github.com/Pugmatt) | Main instance. Multiple load balanced servers. If issues occur on PS4/PS5 with DNS method, replace primary DNS address with 45.55.68.52 |
-| 134.255.231.119 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/de.svg" height="20"> | [ZAP-Hosting](https://github.com/zaphosting) |  |
-| 82.153.241.153 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/tr.svg" height="20"> | [hasankayra04](https://github.com/hasankayra04) | DNS service with NextDNS [Status Page](https://status.hasankayra04.com) (Listed as "Dns Resolver" & "BedrockConnect") |
-| 5.161.83.73 | | <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" height="20"> | [Cybrancee](https://github.com/cybrancee) |  Located in Virginia, United States  |
-| 2.59.252.99 | | <img src="https://flagicons.lipis.dev/flags/4x3/kr.svg" height="20"> | [Minjae](https://github.com/minj-ae) | Located in Seoul, South Korea |
-| 57.128.153.204 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AdrianJoeK](https://github.com/AdrianJoeK) | UK instance. DNS method enabled. |
-| 216.213.181.209 | ✔️ | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AlbieBH](https://github.com/AlbieBH) | UK - Can also be used as a regular ad-blocking DNS. There is no need to set a secondary DNS with this DNS server. |
+| IP Address | DNS-Method Enabled | Gamertag (Add-Friend Method) | Location | Maintainer | Note |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 104.238.130.180 | ✔️ | BCMain, BCMain1, BCMain2, BCMain3 | <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" height="20"> | [Pugmatt](https://github.com/Pugmatt) | Main instance. Multiple load balanced servers. If issues occur on PS4/PS5 with DNS method, replace primary DNS address with 45.55.68.52 |
+| 134.255.231.119 | ✔️ | | <img src="https://flagicons.lipis.dev/flags/4x3/de.svg" height="20"> | [ZAP-Hosting](https://github.com/zaphosting) |  |
+| 82.153.241.153 | ✔️ | HasanBC1 | <img src="https://flagicons.lipis.dev/flags/4x3/tr.svg" height="20"> | [hasankayra04](https://github.com/hasankayra04) | DNS service with NextDNS [Status Page](https://status.hasankayra04.com) (Listed as "Dns Resolver" & "BedrockConnect") |
+| 5.161.83.73 | | | <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" height="20"> | [Cybrancee](https://github.com/cybrancee) |  Located in Virginia, United States  |
+| 2.59.252.99 | | | <img src="https://flagicons.lipis.dev/flags/4x3/kr.svg" height="20"> | [Minjae](https://github.com/minj-ae) | Located in Seoul, South Korea |
+| 57.128.153.204 | ✔️ | | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AdrianJoeK](https://github.com/AdrianJoeK) | UK instance. DNS method enabled. |
+| 216.213.181.209 | ✔️ | | <img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" height="20"> | [AlbieBH](https://github.com/AlbieBH) | UK - Can also be used as a regular ad-blocking DNS. There is no need to set a secondary DNS with this DNS server. |
 </details>
 
 
