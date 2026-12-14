@@ -1,6 +1,8 @@
 package main.com.pyratron.pugmatt.bedrockconnect.server;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import main.com.pyratron.pugmatt.bedrockconnect.*;
+import main.com.pyratron.pugmatt.bedrockconnect.config.Language;
 import main.com.pyratron.pugmatt.bedrockconnect.config.Whitelist;
 import main.com.pyratron.pugmatt.bedrockconnect.config.Custom.CustomEntry;
 import main.com.pyratron.pugmatt.bedrockconnect.config.Custom.CustomServer;
@@ -39,6 +41,10 @@ public class PacketHandler implements BedrockPacketHandler {
 
     private BCPlayer player;
 
+    // Declared by the client itself in the Login packet's ClientData JWT (e.g. "ja_JP");
+    // see handle(LoginPacket). Defaults to English until/unless login completes.
+    private String languageCode = "en_US";
+
     // Used for server icon fix
     private ScheduledThreadPoolExecutor executor = null;
 
@@ -48,6 +54,7 @@ public class PacketHandler implements BedrockPacketHandler {
 
     public void setPlayer(BCPlayer player) {
         this.player = player;
+        player.setLanguageCode(this.languageCode);
     }
 
     public String getIP(String hostname) {
@@ -68,6 +75,10 @@ public class PacketHandler implements BedrockPacketHandler {
 
     @Override
     public PacketSignal handlePacket(BedrockPacket packet) {
+        // Every packet for this session funnels through here before being dispatched to the
+        // specific handle(...) method below, so this is the one place that needs to pick the
+        // reply language for whatever this handler is about to send (form text, errors, kicks).
+        Language.setCurrentLanguage(languageCode);
         if (BedrockConnect.getConfig().isDebugEnabled() && !(packet instanceof PlayerAuthInputPacket)) {
             String id = session.getSocketAddress().toString();
             if (name != null) {
@@ -513,6 +524,19 @@ public class PacketHandler implements BedrockPacketHandler {
             byte[] clientDataPayload = EncryptionUtils.verifyClientData(packet.getClientJwt(), identityPublicKey);
             if (clientDataPayload == null) {
                 throw new IllegalStateException("Client data isn't signed by the given chain data");
+            }
+
+            // Bedrock's ClientData JWT declares the client's UI language (e.g. "ja_JP") in
+            // LanguageCode. Non-fatal if it's missing or malformed: just keep the English default.
+            try {
+                Map<String, Object> clientData = new ObjectMapper().readValue(clientDataPayload, Map.class);
+                Object declaredLanguage = clientData.get("LanguageCode");
+                if (declaredLanguage != null) {
+                    languageCode = declaredLanguage.toString();
+                    Language.setCurrentLanguage(languageCode);
+                }
+            } catch (Exception e) {
+                BedrockConnect.logger.debug("Could not read LanguageCode from ClientData, defaulting to en_US", e);
             }
 
             if (BedrockConnect.getConfig().isOnlineModeEnabled() && session.getPeer() instanceof NetherNetPeer) {

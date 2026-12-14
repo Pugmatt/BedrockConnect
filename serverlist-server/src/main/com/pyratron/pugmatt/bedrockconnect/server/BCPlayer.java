@@ -45,6 +45,11 @@ public class BCPlayer {
 
     private boolean newPlayer = false;
 
+    // Declared by the client at login (ClientData's LanguageCode, e.g. "ja_JP"); used by
+    // Server's inactivity-kick timer, which runs off the Netty thread so it must restate the
+    // language explicitly instead of relying on PacketHandler's per-packet Language.setCurrentLanguage.
+    private String languageCode = "en_US";
+
     private static final NbtMap EMPTY_TAG = NbtMap.EMPTY;
     private static final byte[] EMPTY_LEVEL_CHUNK_DATA;
 
@@ -120,6 +125,14 @@ public class BCPlayer {
 
     public String getUuid() {
         return uuid;
+    }
+
+    public String getLanguageCode() {
+        return languageCode;
+    }
+
+    public void setLanguageCode(String languageCode) {
+        this.languageCode = languageCode == null ? "en_US" : languageCode;
     }
 
     public int getServerLimit() {
