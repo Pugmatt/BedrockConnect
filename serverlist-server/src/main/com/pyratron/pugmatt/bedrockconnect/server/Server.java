@@ -7,6 +7,7 @@ import io.netty.bootstrap.ServerBootstrap;
 import io.netty.channel.nio.NioEventLoopGroup;
 import io.netty.channel.socket.nio.NioDatagramChannel;
 import main.com.pyratron.pugmatt.bedrockconnect.BedrockConnect;
+import main.com.pyratron.pugmatt.bedrockconnect.config.Language;
 import main.com.pyratron.pugmatt.bedrockconnect.logging.LogColors;
 
 import org.cloudburstmc.netty.channel.raknet.RakChannelFactory;
@@ -128,8 +129,13 @@ public class Server {
                 TimerTask task = new TimerTask() {
                     public void run() {
                         for (BCPlayer player : players) {
-                            if(player != null && !player.isActive())
+                            if(player != null && !player.isActive()) {
+                                // This timer runs on its own Thread, not the session's Netty
+                                // event loop, so PacketHandler never gets a chance to call
+                                // Language.setCurrentLanguage for it -- set it explicitly here.
+                                Language.setCurrentLanguage(player.getLanguageCode());
                                 player.disconnect(BedrockConnect.getConfig().getLanguage().getWording("disconnect", "inactivity"));
+                            }
                         }
                     }
                 };

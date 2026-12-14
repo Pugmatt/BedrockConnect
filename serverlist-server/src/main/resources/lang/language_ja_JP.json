@@ -1,0 +1,71 @@
+{
+  "motd": {
+    "heading": "今日のお知らせ",
+    "continueBtn": "サーバー一覧へ進む"
+  },
+  "serverInfo": {
+    "motd": "参加してサーバー一覧を開く",
+    "subMotd": "BedrockConnect サーバー一覧"
+  },
+  "main": {
+    "heading": "サーバー一覧",
+    "message": "",
+    "connectBtn": "サーバーに接続する",
+    "manageBtn": "サーバー一覧を管理する",
+    "exitBtn": "サーバー一覧を終了する"
+  },
+  "manage": {
+    "heading": "サーバー一覧の管理",
+    "addBtn": "サーバーを追加",
+    "removeBtn": "サーバーを削除",
+    "editBtn": "サーバーを編集"
+  },
+  "connect": {
+    "heading": "サーバーに接続する",
+    "addressTitle": "サーバーアドレス",
+    "addressPlaceholder": "IPまたはアドレスを入力してください",
+    "portTitle": "サーバーポート",
+    "portPlaceholder": "ポート番号を入力してください",
+    "displayNameTitle": "(任意) サーバー一覧に表示する名前",
+    "addToggle": "サーバー一覧に追加する"
+  },
+  "add": {
+    "heading": "サーバーを追加"
+  },
+  "edit": {
+    "heading": "サーバーを編集",
+    "chooseHeading": "サーバーを選択してください",
+    "serverDropdown": "サーバー"
+  },
+  "remove": {
+    "heading": "サーバーを削除",
+    "serverDropdown": "サーバー"
+  },
+  "serverGroup": {
+    "backBtn": "一覧に戻る"
+  },
+  "retriggerMsg": {
+    "tip": "しゃがむ、または攻撃するとポップアップを再表示します",
+    "chat": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n==!!== しゃがむ、または攻撃するとポップアップを再表示します ==!!==\n\n\n\n\n\n\n\n\n\n\n"
+  },
+  "error": {
+    "heading": "エラー",
+    "addressLarge": "アドレスが長すぎます。(253文字以内にしてください)",
+    "portLarge": "ポート番号が長すぎます。(10文字未満にしてください)",
+    "nameLarge": "表示名が長すぎます。(36文字以内にしてください)",
+    "invalidAddress": "有効なアドレスを入力してください。(例: play.example.net, 172.16.254.1)",
+    "invalidPort": "数字のみで有効なポート番号を入力してください",
+    "invalidName": "表示名には文字、数字、および文字間のスペースのみ使用できます",
+    "serverLimit": "サーバー一覧の上限(%MAX_SERVERS%件)に達しています。追加するには既存のサーバーを削除してください。",
+    "invalidUserServer": "無効なサーバーアドレスです",
+    "invalidServerConnect": "数字のみで構成された有効なIP/アドレスとポート番号を入力してください。",
+    "invalidServerRemove": "削除対象のサーバーが無効です",
+    "invalidServerEdit": "編集対象のサーバーが無効です",
+    "transferError": "サーバーへの接続中にエラーが発生しました。アドレスが無効です。"
+  },
+  "disconnect": {
+    "inactivity": "非アクティブのため切断されました",
+    "exit": "サーバー一覧を終了します",
+    "dataError": "プレイヤーデータの取得中に問題が発生しました。問題が続く場合はBedrockConnectのGitHubまでご報告ください。"
+  }
+}
